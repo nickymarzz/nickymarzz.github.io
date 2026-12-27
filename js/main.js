@@ -34,7 +34,7 @@ const portfolioData = {
       categoryName: "AI & Computer Vision",
       title: "Food Freshness Image Classification System",
       tagline: "Dual-model MobileNetV2 system for 10-class produce taxonomy and freshness spoilage detection",
-      badge: "Computer Vision / MLOps",
+      badge: "Computer Vision",
       description: "An end-to-end computer vision pipeline and MLOps architecture identifying 10 botanical produce categories and quantifying freshness (Fresh vs. Rotten) in real time using dual MobileNetV2 transfer learning models, FastAPI, Gradio, MongoDB audit logging, and Docker.",
       problem: "Manual produce inspection in supply chain logistics is subjective, error-prone, and time-intensive.",
       solution: "Engineered a dual MobileNetV2 transfer learning pipeline trained on 12,000 stratified images, served via an asynchronous FastAPI REST API, Gradio web UI, MongoDB telemetry logging, and Docker containerization.",
@@ -72,7 +72,7 @@ const portfolioData = {
       categoryName: "Backend & Full-Stack",
       title: "Sejong Gym Check-in App (SGC)",
       tagline: "Mobile-first gym capacity tracking and contactless NFC check-in/out platform",
-      badge: "Mobile / Laravel / NFC",
+      badge: "Mobile / NFC",
       description: "A full-stack campus fitness platform for Sejong University combining a React Native (Expo SDK 58) student app, a Laravel 11 / PHP 8.5 REST API, MongoDB 6.0+ with atomic concurrency locking, Redis, and a Chart.js admin dashboard with contactless NFC and SSE.",
       problem: "Campus fitness centers faced congested entry queues, manual sign-in privacy gaps, and lack of real-time capacity visibility.",
       solution: "Built a contactless NFC check-in/out flow backed by Laravel 11 JWT auth, MongoDB $jsonSchema rules, atomic single-document occupancy locking, Server-Sent Events, and an admin analytics dashboard.",
@@ -397,8 +397,12 @@ function initFilters() {
   const filterButtons = document.querySelectorAll(".filter-btn");
   filterButtons.forEach(btn => {
     btn.addEventListener("click", () => {
-      filterButtons.forEach(b => b.classList.remove("active"));
+      filterButtons.forEach(b => {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
       btn.classList.add("active");
+      btn.setAttribute("aria-selected", "true");
       const category = btn.getAttribute("data-filter");
       renderProjects(category);
     });
