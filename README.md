@@ -22,7 +22,7 @@ This repository automatically deploys to **GitHub Pages** using **GitHub Actions
 - **Custom 2D Wireframe Engine**: The hero section features a fully custom 3D torus wireframe renderer projected onto a 2D Canvas without Three.js.
 - **Command Palette Navigation**: Press `/` anywhere on the site (outside of inputs) to open a HUD-style fuzzy-search command palette that jumps between sections and triggers actions.
 - **Konami Code Override**: Enter `↑ ↑ ↓ ↓ ← → ← → B A` on your keyboard to trigger a global CSS variable override, swapping the cyan primary accents for a high-contrast magenta colorway.
-- **Data-UI Separation**: All 16 featured projects are stored as clean JSON in `js/main.js` and dynamically rendered into DOM nodes via an efficient template literal injection.
+- **Data-UI Separation**: All 12 featured projects are stored as clean JSON in `js/main.js` and dynamically rendered into DOM nodes via an efficient template literal injection.
 - **Performance & A11y Optimized**: Target Lighthouse 90+ with `loading="lazy"` images, font-display preloading, strict WCAG AA contrast colors, hidden `skip-link` components, and robust `prefers-reduced-motion` fallbacks to kill heavy animations on demand.
 
 ---
@@ -49,11 +49,11 @@ This repository automatically deploys to **GitHub Pages** using **GitHub Actions
 
 ## 🛠️ Featured Repositories
 
-The portfolio highlights 16 curated repositories across 3 core engineering domains:
+The portfolio highlights 12 curated repositories across 3 core engineering domains:
 
-1. **AI & Machine Learning**: Custom Convolutional Neural Networks, OpenRouter LLM implementations, and Image Processing filters.
-2. **Data Analytics**: PySpark ETL pipelines on Databricks and MATLAB Digital Signal Processing.
-3. **Backend & Systems**: Java-based game engines, MERN-stack apps, Flask security tools, and ACID-compliant relational SQL architectures.
+1. **AI & Machine Learning**: Dual-model MobileNetV2 produce classification & freshness detection (FastAPI, Gradio, Docker), OpenRouter LLM config repair watchdog, and image processing filters.
+2. **Data Analytics**: `Campus-Database-Universe` (unified 30-table ecosystem with Obsidian-style 3D database graph, FastAPI, Databricks Lakehouse & PySpark/Spark SQL) and MATLAB Digital Signal Processing.
+3. **Backend & Systems**: `Sejong-Gym-Check-in-App` (React Native / Expo, Laravel 11, MongoDB, contactless NFC & SSE), Java-based game engine & bank system, MERN-stack apps, Flask security tools, and PHP/SQL systems.
 
 ---
 

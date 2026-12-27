@@ -33,95 +33,57 @@ const portfolioData = {
       category: "ai",
       categoryName: "AI & Computer Vision",
       title: "Food Freshness Image Classification System",
-      tagline: "Deep learning convolutional neural network (CNN) for agricultural produce quality grading",
-      badge: "Computer Vision",
-      description: "A computer vision system designed to inspect fruits and vegetables and classify their freshness stage using custom Convolutional Neural Networks (CNNs) built with TensorFlow and Keras.",
+      tagline: "Dual-model MobileNetV2 system for 10-class produce taxonomy and freshness spoilage detection",
+      badge: "Computer Vision / MLOps",
+      description: "An end-to-end computer vision pipeline and MLOps architecture identifying 10 botanical produce categories and quantifying freshness (Fresh vs. Rotten) in real time using dual MobileNetV2 transfer learning models, FastAPI, Gradio, MongoDB audit logging, and Docker.",
       problem: "Manual produce inspection in supply chain logistics is subjective, error-prone, and time-intensive.",
-      solution: "Constructed an end-to-end computer vision pipeline featuring data augmentation, CNN feature extraction, hyperparameter tuning, and comprehensive confusion matrix evaluation.",
-      tech: ["Python", "TensorFlow", "Keras", "OpenCV", "CNN", "Jupyter Notebook"],
+      solution: "Engineered a dual MobileNetV2 transfer learning pipeline trained on 12,000 stratified images, served via an asynchronous FastAPI REST API, Gradio web UI, MongoDB telemetry logging, and Docker containerization.",
+      tech: ["Python", "TensorFlow", "MobileNetV2", "FastAPI", "Gradio", "MongoDB", "Docker"],
       github: "https://github.com/nickymarzz/Food-Freshness-Image-Prediction-System",
       highlights: [
-        "End-to-end dataset preprocessing & image augmentation pipeline",
-        "Multi-class convolutional neural network architecture",
-        "High accuracy validation on fresh vs. rotten produce datasets"
+        "Dual MobileNetV2 transfer learning heads for binary freshness & 10-class taxonomy",
+        "FastAPI REST API, interactive Gradio dashboard, and MongoDB audit logging",
+        "Reproducible 6-stage training pipeline and Docker-ready deployment"
       ],
-      metric: "Achieved 94.2% validation accuracy on fresh vs. rotten sets"
+      metric: "95.28% freshness & 97.09% 10-class test accuracy with <100ms latency"
     },
     {
-      id: "databricks-analytics",
+      id: "campus-database-universe",
       category: "data",
-      categoryName: "Data & Analytics",
-      title: "Databricks Analytics & Executive Dashboard",
-      tagline: "Scalable data ingestion, distributed transformation, and executive BI metric visualization",
-      badge: "Data Engineering",
-      description: "A comprehensive data processing and analytical dashboard solution built using Databricks notebooks, PySpark transformations, and SQL analytics to uncover key business patterns.",
-      problem: "Raw unstructured datasets require scalable ETL pipelines to derive clean, actionable business intelligence.",
-      solution: "Leveraged distributed Databricks runtime to process and normalize complex datasets, running analytical SQL queries and building automated visual KPI dashboards.",
-      tech: ["Databricks", "PySpark", "SQL", "Data Cleaning", "ETL", "Jupyter"],
-      github: "https://github.com/nickymarzz/databricksproject",
+      categoryName: "Data & Databases",
+      title: "Campus Database Universe",
+      tagline: "Unified 30-table university database ecosystem with an Obsidian-style 3D graph and Spark SQL lab",
+      badge: "3D Graph / Lakehouse",
+      description: "A unified university-themed database monorepo and interactive 3D Database Graph web app combining UniDB, WorldPlate Cafeteria, and Databricks Lakehouse & Sejong NLP into one interconnected ecosystem with full git history preserved via git subtree.",
+      problem: "Separate course database schemas and analytics notebooks lacked a unified cross-domain view and interactive lineage tracing.",
+      solution: "Merged all three repositories with git subtree and built a FastAPI + SQLite 30-table backend with Spark SQL compatibility, plus a React/Vite/Three.js 3D force-graph explorer, Cross-Domain SQL Lab, Student 360° view, and Sejong NLP dashboard.",
+      tech: ["FastAPI", "React", "Three.js", "PySpark", "Databricks", "SQLite", "SQL"],
+      github: "https://github.com/nickymarzz/Campus-Database-Universe",
       highlights: [
-        "Distributed PySpark data transformations & schema normalization",
-        "Analytical data modeling and aggregation queries",
-        "Executive dashboard for quick stakeholder evaluation"
+        "Obsidian-style 3D force-directed graph of 30 tables and foreign-key/bridge links",
+        "Cross-Domain SQL & Spark SQL Lab with live 3D query trace highlighting",
+        "Preserves UniDB, WorldPlate, and Databricks/Sejong NLP histories via git subtree"
       ],
-      metric: "Reduced data processing pipeline latency by 40%"
+      metric: "Unified 30-table ecosystem across 3 domains with live 3D SQL query tracing"
     },
     {
       id: "sejong-gym",
       category: "backend",
       categoryName: "Backend & Full-Stack",
-      title: "Sejong Gym Access & Capacity Manager (SGC)",
-      tagline: "Real-time student check-in, facility reservation, and live capacity tracking web app",
-      badge: "Web Application",
-      description: "A specialized web application engineered for Sejong University's gymnasium to streamline student attendance, manage facility time slots, and prevent overcrowding through live capacity tracking.",
-      problem: "Campus fitness centers faced congested front-desk check-in bottlenecks and lack of real-time capacity visibility.",
-      solution: "Developed an interactive web platform with student authentication, appointment scheduling, and automated capacity counting with administrative controls.",
-      tech: ["JavaScript", "Full-Stack Web", "REST API", "Database Systems", "HTML5/CSS3"],
+      title: "Sejong Gym Check-in App (SGC)",
+      tagline: "Mobile-first gym capacity tracking and contactless NFC check-in/out platform",
+      badge: "Mobile / Laravel / NFC",
+      description: "A full-stack campus fitness platform for Sejong University combining a React Native (Expo SDK 58) student app, a Laravel 11 / PHP 8.5 REST API, MongoDB 6.0+ with atomic concurrency locking, Redis, and a Chart.js admin dashboard with contactless NFC and SSE.",
+      problem: "Campus fitness centers faced congested entry queues, manual sign-in privacy gaps, and lack of real-time capacity visibility.",
+      solution: "Built a contactless NFC check-in/out flow backed by Laravel 11 JWT auth, MongoDB $jsonSchema rules, atomic single-document occupancy locking, Server-Sent Events, and an admin analytics dashboard.",
+      tech: ["React Native", "Expo", "Laravel 11", "PHP", "MongoDB", "Redis", "NFC"],
       github: "https://github.com/nickymarzz/Sejong-Gym-Check-in-App",
       highlights: [
-        "Live capacity tracking and queue reduction for university students",
-        "Automated check-in timestamps and user booking management",
-        "Clean, responsive interface optimized for mobile student access"
+        "Atomic occupancy locking (claimOccupancySlot) preventing over-capacity races",
+        "Zero-trust passive NFC entrance stickers paired with JWT auth and SSE updates",
+        "Admin dashboard with live monitoring, bulk check-out, and Chart.js 7-day analytics"
       ],
-      metric: "Handled 500+ concurrent student check-ins during peak hours"
-    },
-    {
-      id: "worldplate-db",
-      category: "backend",
-      categoryName: "Databases & Backend",
-      title: "WorldPlate Relational Database Application",
-      tagline: "Multi-tier culinary platform featuring 3NF normalized schema design and complex queries",
-      badge: "Database Systems",
-      description: "A full-stack culinary database system designed to handle complex relationships between global recipes, nutritional information, multi-step directions, and user interactions.",
-      problem: "Modeling many-to-many relationships in multi-ingredient culinary databases often leads to redundancy and slow queries.",
-      solution: "Designed and implemented a 3NF normalized database schema with indexed foreign keys, supporting dynamic search, filtering by dietary constraints, and CRUD operations.",
-      tech: ["JavaScript", "SQL", "Relational Database", "Backend API", "CSS3"],
-      github: "https://github.com/nickymarzz/WorldPlate-Recipe-App-Database",
-      highlights: [
-        "Third Normal Form (3NF) relational schema with referential integrity",
-        "Optimized SQL queries for ingredient matching and filtering",
-        "Full-stack interface connecting client queries with backend data"
-      ],
-      metric: "Optimized multi-ingredient join queries to under 50ms"
-    },
-    {
-      id: "unidb-system",
-      category: "backend",
-      categoryName: "Databases & Backend",
-      title: "UniDB University Management Database",
-      tagline: "Academic administration platform with ACID compliance and optimized query structures",
-      badge: "Database Systems",
-      description: "A university database architecture and application managing student enrollments, course catalogs, faculty departments, and grading systems with strict data integrity.",
-      problem: "Academic records demand strict consistency, prerequisite validation, and concurrency control.",
-      solution: "Implemented comprehensive relational schema with primary/foreign key constraints, audit records, and dynamic frontend query workflows.",
-      tech: ["JavaScript", "SQL", "Relational Modeling", "Database Administration"],
-      github: "https://github.com/nickymarzz/UniDB-Database-Project",
-      highlights: [
-        "Comprehensive academic entity-relationship model",
-        "Data validation constraints ensuring zero orphan records",
-        "Interactive dashboard for student & course queries"
-      ],
-      metric: "Enforced 100% data integrity with zero orphan records"
+      metric: "35/35 PHPUnit tests passing (122 assertions) with <200ms API latency"
     },
     {
       id: "crypto-flask",
@@ -153,6 +115,7 @@ const portfolioData = {
       problem: "University students often struggle with tracking assignments across multiple courses using fragmented tools.",
       solution: "Developed a centralized, open-source management platform using the MERN stack to streamline academic project workflows.",
       tech: ["MongoDB", "Express", "React", "Node.js", "JavaScript"],
+      demo: "https://nickymarzz.github.io/studyflow-app/",
       github: "https://github.com/nickymarzz/studyflow-app",
       highlights: [
         "Full-stack MERN architecture for scalable state management",
@@ -160,25 +123,6 @@ const portfolioData = {
         "Real-time task tracking and organizational tools"
       ],
       metric: "Streamlined academic workflow for 30+ university students"
-    },
-    {
-      id: "kerisfullstack-rework",
-      category: "backend",
-      categoryName: "Backend & Full-Stack",
-      title: "KERIS Fullstack Platform",
-      tagline: "Modern web application rework built with the MERN stack",
-      badge: "Web Application",
-      description: "A full-stack website rework for KERIS, upgrading previous infrastructure to a modern JavaScript ecosystem to improve performance and user experience.",
-      problem: "Legacy web infrastructure lacked the responsiveness and dynamic data management required by modern users.",
-      solution: "Re-engineered the platform from the ground up using MongoDB, Express, React, and Node.js for a cohesive full-stack experience.",
-      tech: ["MongoDB", "Express", "React", "Node.js", "JavaScript"],
-      github: "https://github.com/nickymarzz/kerisfullstack-rework",
-      highlights: [
-        "Complete platform rework using modern JavaScript frameworks",
-        "Responsive React frontend connected to an Express backend",
-        "Dynamic data management with MongoDB"
-      ],
-      metric: "Improved page load speeds by 60% with React frontend"
     },
     {
       id: "bank-management-system",
@@ -245,20 +189,6 @@ const portfolioData = {
       metric: "Maintained a stable 60 FPS rendering cycle",
       tech: ["Java", "OOP", "Game Engine", "Event Listeners"],
       github: "https://github.com/nickymarzz/javaproject"
-    },
-    {
-      id: "keris2026-dev",
-      category: "backend",
-      categoryName: "Backend & Full-Stack",
-      title: "KERIS Website Development",
-      tagline: "Development build for the next-generation KERIS platform",
-      badge: "Web Application",
-      description: "A development repository for constructing the frontend interface and responsive architecture of the KERIS website.",
-      problem: "Iterative UI/UX prototyping required a separate, safe development environment for component testing.",
-      solution: "Utilized modern JavaScript and modular component structures to test and refine application layouts.",
-      metric: "Accelerated component testing iteration cycles by 50%",
-      tech: ["JavaScript", "HTML", "CSS", "Frontend Development"],
-      github: "https://github.com/nickymarzz/keris2026-dev"
     },
     {
       id: "spm-quiz-system",
@@ -530,7 +460,7 @@ function openProjectModal(projectId) {
     <div class="modal-highlights">
       <h4><i class="ph ph-sparkle"></i> Execution_Highlights</h4>
       <ul>
-        ${project.highlights.map(h => `<li>${h}</li>`).join("")}
+        ${(project.highlights || []).map(h => `<li>${h}</li>`).join("")}
       </ul>
     </div>
 
